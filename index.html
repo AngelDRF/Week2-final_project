@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final project</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css"
+        integrity="sha384-AYmEC3Yw5cVb3ZcuHtOA93w35dYTsvhLPVnYs9eStHfGJvOvKxVfELGroGkvsg+p" crossorigin="anonymous" />
+    <script src="script.js"></script>
+    <script src="https://kit.fontawesome.com/a8fd17e7a6.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <section id="landing">
+        <nav>
+            <div class="row nav__row">
+                <div class="nav__logo">
+                    <img src="./assets/logo.2c489fc453a1783cbadacf914efa3df6.svg" class="nav__logo--img" alt="Logo">
+                    <div class="nav__logo--title">Treact</div>
+                </div>
+                <div class="nav__links">
+                    <a href="#" class="nav__link">About</a>
+                    <a href="#" class="nav__link">Blog</a>
+                    <a href="#" class="nav__link">Pricing</a>
+                    <a href="#" class="nav__link">Contact Us</a>
+                    <a href="#" class="nav__link login">Login</a>
+                    <a href="#" class="nav__link nav__link--primary">Sign Up</a>
+                </div>
+                <button class="btn__menu" onclick="openMenu()">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="btn__menu--svg">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+        <div class="modal">
+            <button class="btn__menu btn__menu--close" onclick="closeMenu()">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="light___StyledCloseIcon-lj69nl-14 fASujC">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <div class="modal__links">
+                <a href="#about" class="modal__link" onclick="closeMenu()">About</a>
+                <a href="#blog" class="modal__link" onclick="closeMenu()">Blog</a>
+                <a href="#pricing" class="modal__link" onclick="closeMenu()">Pricing</a>
+                <a href="#contact us" class="modal__link" onclick="closeMenu()">Contact Us</a>
+                <a href="#login" class="modal__link" onclick="closeMenu()">Login</a>
+                <a href="#sign up" class="modal__link modal__link--primary" onclick="closeMenu()">Sign Up</a>
+            </div>
+        </div>
+        <header>
+            <div class="container">
+                <div class="row">
+                    <div class="header__description">
+                        <h1>Beautiful React Templates<span class="purple"> for you.</span>
+                        </h1>
+                        <p class="header__description--para">Our templates are easy to setup, understand and customize. Fully modular components with a variety of pages and components.</p>
+                        <div class="header__email">
+                            <input type="email" class="header__email--input" placeholder="Enter your E-mail">
+                            <button class="header__email--button">Get Started</button>
+                        </div>
+                        <p class="header__customers--title">Our Trusted Customers</p>
+                        <img src="./assets/customers-logo-strip.680ac7c2e8ae28161d2c.png" class="header__customers--img" alt="">
+                    </div>
+                    <figure class="header__description--img">
+                        <img src="./assets/design-illustration-2.6da6a00b20c07c4a9b65d1870679e1b8.svg" class="header__img" alt="">
+                    </figure>
+            </div>
+        </header>
+    </section>
+    <main>
+        <section id="features">
+            <div class="container">
+                <div class="row__narrow">
+                    <h3 class="section__tag">Features</h3>
+                    <h2 class="section__head">We Have Amazing<span class="purple"> Service.</span></h2>
+                    <p class="section__para">We offer a powerful set of features designed to make building, customizing, and scaling your website incredibly simple and stress-free.</p>
+                    <div class="features">
+                        <div class="feature">
+                            <div class="feature__dev">
+                                <figure class="feature__dev--img">
+                                    <img src="./assets/shield-icon.daefe14b320b14fbd9cbd18908ac93ec.svg" class="feature_img" alt="">
+                                </figure>
+                                <div class="feature__dev--text">
+                                    <h2 class="feature__dev--title">Secure</h2>
+                                    <p class="feature__dev--para">We use advanced encryption and industry standards.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature__dev">
+                                <figure class="feature__dev--img">
+                                    <img src="./assets/support-icon.f9253ffa8cb6ffde5bbaa05eb5136375.svg" class="feature_img" alt="">
+                                </figure>
+                                <div class="feature__dev--text">
+                                    <h2 class="feature__dev--title">24/7 Support</h2>
+                                    <p class="feature__dev--para">Our team is available around the clock to help you.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature__dev">
+                                <figure class="feature__dev--img">
+                                    <img src="./assets/customize-icon.367468c90fd796009b97fbfba67b2c6a.svg" class="feature_img" alt="">
+                                </figure>
+                                <div class="feature__dev--text">
+                                    <h2 class="feature__dev--title">Customizable</h2>
+                                    <p class="feature__dev--para">Easily customizable with modular components.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature__dev">
+                                <figure class="feature__dev--img">
+                                    <img src="./assets/reliable-icon.1367510a8f0a1bec76dc425d25f92f43.svg" class="feature_img" alt="">
+                                </figure>
+                                <div class="feature__dev--text">
+                                    <h2 class="feature__dev--title">Reliable</h2>
+                                    <p class="feature__dev--para">Built with stability and consistency to ensure long-term performance.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature__dev">
+                                <figure class="feature__dev--img">
+                                    <img src="./assets/fast-icon.dbb971a73d4805d2fc3bcdacdb55beba.svg" class="feature_img" alt="">
+                                </figure>
+                                <div class="feature__dev--text">
+                                    <h2 class="feature__dev--title">Fast</h2>
+                                    <p class="feature__dev--para">Optimized code for blazing fast speed and reliability.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature__dev">
+                                <figure class="feature__dev--img">
+                                    <img src="./assets/simple-icon.673b7e1750b2a4ef32907fc164828d00.svg" class="feature_img" alt="">
+                                </figure>
+                                <div class="feature__dev--text">
+                                    <h2 class="feature__dev--title">Easy</h2>
+                                    <p class="feature__dev--para">Simple, intuitive, and designed for effortless use.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="quality">
+            <div class="container">
+                <div class="row">
+                    <div class="quality__description">
+                        <h3 class="section__tag">Quality Work</h3>
+                        <h2 class="section__head"> Designed & Developed by<span class="purple"> Professionals.</span></h2>
+                        <p class="section__para">Our templates are easy to set up, understand and customize. Built using the latest technologies with performance and flexibility in mind.</p>
+                        <button class="btn">Learn More</button>
+                    </div>
+                    <figure class="quality__description--img">
+                        <img src="./assets/hero-screenshot-1.40a097b525c2f8c9808e.png" class="quality__img" alt="">
+                    </figure>
+                </div>
+            </div>
+        </section>
+        <section id="steps">
+            <div class="container">
+                <div class="row">
+                    <figure class="steps__description--img">
+                        <img src="./assets/hero-screenshot-2.241aac1fbc66db29d873.png" class="steps__img" alt="">
+                    </figure>
+                    <div class="steps__description">
+                        <h3 class="section__tag">Steps</h3>
+                        <h2 class="section__head">Easy to<span class="purple"> Get Started.</span></h2>
+                        <div class="steps__description--list">
+                            <div class="step">
+                                <h3 class="step__number">01</h3>
+                                <div class="step__description">
+                                    <h4 class="step__head">Register</h4>
+                                    <p class="step__para">Create an account with us using Google or Facebook.</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <h3 class="step__number">02</h3>
+                                <div class="step__description">
+                                    <h4 class="step__head">Download</h4>
+                                    <p class="step__para">Browse and Download the template that you like from the marketplace.</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <h3 class="step__number">03</h3>
+                                <div class="step__description">
+                                    <h4 class="step__head">Run</h4>
+                                    <p class="step__para">Follow the instructions to setup and customize the template to your needs.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="values">
+            <div class="container">
+                <div class="row">
+                    <div class="values__description">
+                        <h3 class="section__tag">Values</h3>
+                        <h2 class="section__head">We Always Abide by Our<span class="purple"> Principles.</span></h2>
+                        <p class="section__para">Our core values shape everything we do from how we build our products to how we interact with our community and drive growth. We're committed to transparency, delivering exceptional quality, and always prioritizing the needs of our customers at every stage of development.</p>
+                        <div class="values__list">
+                            <div class="value">
+                                <div class="value__head">
+                                    <figure class="value__description--img">
+                                        <i class="fa-solid fa-dollar-sign"></i>
+                                    </figure>
+                                    <h3 class="value__description--title">Affordable</h3>
+                                </div>
+                                <p class="value__description--para">We promise to offer you the best rate we can - at par with the industry standard.</p>
+                            </div>
+                            <div class="value">
+                                <div class="value__head">
+                                    <figure class="value__description--img">
+                                        <i class="fa-solid fa-briefcase"></i>
+                                    </figure>
+                                    <h3 class="value__description--title">Professionalism</h3>
+                                </div>
+                                <p class="value__description--para">We assure you that our templates are designed and created by professional designers.</p>
+                            </div>
+                        </div>
+                        <button class="btn">Learn More</button>
+                    </div>
+                    <img src="./assets/prototype-illustration.21bc4b3f612a2f257c3d361067582485.svg" class="values_img" alt="">
+                </div>
+            </div>
+        </section>
+        <section id="pricing">
+            <div class="container">
+                <div class="row">
+                    <h3 class="section__tag">Pricing</h3>
+                    <h2 class="section__head">Reasonable & Flexible<span> Plans.</span></h2>
+                    <p class="section__para">We have pricing plans that fit all sizes. Whether you're just getting started or need advanced features, we've got you covered.</p>
+                    <div class="plans">
+                        <div class="plan">
+                            <div class="stripe"></div>
+                            <div class="plan__head">
+                                <h3 class="plan__name">Personal</h3>
+                                <h4 class="plan__cost">$17.99</h4>
+                                <h3 class="plan__period">Monthly</h3>
+                            </div>
+                            <div class="plan__mid">
+                                <div class="plan__users">For individuals</div>
+                                <div class="plan__feature">30 Templates</div>
+                                <div class="plan__feature">7 Landing Pages</div>
+                                <div class="plan__feature">12 Internal Pages</div>
+                                <div class="plan__feature">Basic Assistance</div>
+                            </div>
+                            <div class="plan__footer">
+                                <button class="plan__btn">Buy Now</button>
+                            </div>
+                        </div>
+                        <div class="plan">
+                            <div class="stripe"></div>
+                            <div class="plan__head">
+                                <h3 class="plan__name">Business</h3>
+                                <h4 class="plan__cost">$37.99</h4>
+                                <h3 class="plan__period">Monthly</h3>
+                            </div>
+                            <div class="plan__mid">
+                                <div class="plan__users">For Small Businesses</div>
+                                <div class="plan__feature">60 Templates</div>
+                                <div class="plan__feature">15 Landing Pages</div>
+                                <div class="plan__feature">22 Internal Pages</div>
+                                <div class="plan__feature">Priority Assistance</div>
+                            </div>
+                            <div class="plan__footer">
+                                <button class="plan__btn">Buy Now</button>
+                            </div>
+                        </div>
+                        <div class="plan">
+                            <div class="stripe"></div>
+                            <div class="plan__head">
+                                <h3 class="plan__name">Enterprise</h3>
+                                <h4 class="plan__cost">$57.99</h4>
+                                <h3 class="plan__period">Monthly</h3>
+                            </div>
+                            <div class="plan__mid">
+                                <div class="plan__users">For Large Companies</div>
+                                <div class="plan__feature">90 Templates</div>
+                                <div class="plan__feature">27 Landing Pages</div>
+                                <div class="plan__feature">37 Internal Pages</div>
+                                <div class="plan__feature">Personal Assistance</div>
+                            </div>
+                            <div class="plan__footer">
+                                <button class="plan__btn">Buy Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="testimonials">
+            <div class="container">
+                <div class="row">
+                    <img src="./assets/love-illustration.c759090fa833369ad6ffb6eb19cacb3e.svg" class="testimonials__description--img" alt="">
+                    <div class="testimonials__description">
+                        <h3 class="section__tag">Testimonials</h3>
+                        <h2 class="section__head">Our Clients<span class="purple"> Love Us</span></h2>
+                        <p class="section__para">We have helped hundreds of clients launch and scale beautifully designed, lightning-fast websites. Here's what some of them have to say.</p>
+                        <div class="testimonial">
+                            <div class="testimonial__description--rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <h4 class="testimonial__description--head">Amazing User Experience</h4>
+                            <p class="testimonial__description--para">" The team was incredibly professional, highly responsive, and deeply knowledgeable throughout every stage of the project. They took the time to truly understand our vision, communicated clearly and consistently, and transformed our ideas into a final product that not only met but far exceeded our expectations. Their dedication and attention to detail made the entire experience seamless and rewarding."</p>
+                            <div class="testimonial__description--footer">
+                                <div class="testimonial_user">
+                                    <img src="./assets/photo-1494790108377-be9c29b29330.avif" class="testimonial__img" alt="">
+                                    <div class="testimonial_info">
+                                        <h4 class="user__name">Charlotte Hale</h4>
+                                        <h4 class="user__role">Director, Delos Inc.</h4>
+                                    </div>
+                                </div>
+                                <div class="testimonial__btns">
+                                    <button class="testimonial__btn">
+                                        <i class="fa-solid fa-arrow-left"></i>
+                                    </button>
+                                    <div class="separate"></div>
+                                    <button class="testimonial__btn">
+                                        <i class="fa-solid fa-arrow-right"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="start">
+            <div class="container">
+                <div class="row">
+                    <div class="start__container">
+                        <div class="start__row">
+                            <div class="start__info">
+                                Developers all over the world are happily using Treact.
+                            </div>
+                            <div class="start__btns">
+                                <button class="start__btn btn">Get Started</button>
+                                <button class="start__btn btn">Contact Us</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="row footer__row">
+            <div class="footer__colums">
+                <div class="footer__column">
+                    <h3 class="footer__column--name">Main</h3>
+                    <a class="footer__column--link">Blog</a>
+                    <a class="footer__column--link">FAQs</a>
+                    <a class="footer__column--link">Support</a>
+                    <a class="footer__column--link">About Us</a>
+                </div>
+                <div class="footer__column">
+                    <h3 class="footer__column--name">Product</h3>
+                    <a class="footer__column--link">Log In</a>
+                    <a class="footer__column--link">Personal</a>
+                    <a class="footer__column--link">Business</a>
+                    <a class="footer__column--link">Team</a>
+                </div>
+                <div class="footer__column">
+                    <h3 class="footer__column--name">Press</h3>
+                    <a class="footer__column--link">Logos</a>
+                    <a class="footer__column--link">Events</a>
+                    <a class="footer__column--link">Stories</a>
+                    <a class="footer__column--link">Office</a>
+                </div>
+                <div class="footer__column">
+                    <h3 class="footer__column--name">Team</h3>
+                    <a class="footer__column--link">Career</a>
+                    <a class="footer__column--link">Founders</a>
+                    <a class="footer__column--link">Culture</a>
+                    <a class="footer__column--link">Onboarding</a>
+                </div>
+                <div class="footer__column">
+                    <h3 class="footer__column--name">Legal</h3>
+                    <a class="footer__column--link">GDPR</a>
+                    <a class="footer__column--link">Privacy Policy</a>
+                    <a class="footer__column--link">Terms of Service</a>
+                    <a class="footer__column--link">Disclaimer</a>
+                </div>
+            </div>
+            <div class="footer__separator"></div>
+            <div class="footer__footer">
+                <div class="footer__logo">
+                    <img src="./assets/logo-light.d9a5d1b5be5ea077b26864fdfc2e96a4.svg" class="footer__logo--img" alt="">
+                    <h4 class="footer__logo--title">Treact Inc.</h4>
+                </div>
+                <div class="footer__copyright">© 2018 Treact Inc. All Rights Reserved</div>
+                <div class="footer__socials">
+                    <a class="footer__socials--link">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a class="footer__socials--link">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+                    <a class="footer__socials--link">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
